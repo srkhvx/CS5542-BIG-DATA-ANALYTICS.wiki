@@ -28,3 +28,11 @@ Since i used sequential training i generated 20 models instead of 1. And i did t
 Now i generated captions using all 40 models and got 40 captions.
 Please see below!
 [Captions generated!](https://github.com/srkhvx/CS5542-BIG-DATA-ANALYTICS/blob/LAB-ASSIGNMENT-3/Output%20of%2020%20Models.txt)
+
+Now i tried Clustering on my Data Set Features file which contains the features extracted using VGG16 model. But it has been 2 days i am stuck on error.
+Please see my code, i am certain that my code is alright but i have dependencies issue in my project which usually happens.
+![](https://github.com/srkhvx/CS5542-BIG-DATA-ANALYTICS/blob/LAB-ASSIGNMENT-3/Cluster%20plot.PNG)
+I have successfully reduced dimensions of my feature vectors for all the images and now i just have to plot them but getting issues in plotting.
+
+I am getting following error.
+![](https://github.com/srkhvx/CS5542-BIG-DATA-ANALYTICS/blob/LAB-ASSIGNMENT-3/error.PNG)
